@@ -1,0 +1,39 @@
+🔑 DATABASE_URL загружен: postgresql:***@localhost:5432/smeta360
+🔍 DB META: {
+  host: 'localhost',
+  port: '5432',
+  user: 'user',
+  passwordLength: 8,
+  hasPassword: true,
+  database: 'smeta360'
+}
+⚠️ Не удалось прочитать CA сертификат: ENOENT: no such file or directory, open './ca.pem'
+🚀 Запуск исправленного сервера...
+🔧 Настроена расширенная CORS политика
+❌ Ошибка выполнения запроса: {
+  text: 'SELECT NOW() as current_time...',
+  duration: '10ms',
+  error: ''
+}
+⚠️  Будем работать без базы данных (статические данные)
+❌ Ошибка подключения: 
+node:events:497
+      throw er; // Unhandled 'error' event
+      ^
+
+Error: listen EADDRINUSE: address already in use 0.0.0.0:26053
+    at Server.setupListenHandle [as _listen2] (node:net:1940:16)
+    at listenInCluster (node:net:1997:12)
+    at node:net:2206:7
+    at process.processTicksAndRejections (node:internal/process/task_queues:90:21)
+Emitted 'error' event on Server instance at:
+    at emitErrorNT (node:net:1976:8)
+    at process.processTicksAndRejections (node:internal/process/task_queues:90:21) {
+  code: 'EADDRINUSE',
+  errno: -98,
+  syscall: 'listen',
+  address: '0.0.0.0',
+  port: 26053
+}
+
+Node.js v22.20.0
